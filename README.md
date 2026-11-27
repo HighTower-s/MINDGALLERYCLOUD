@@ -3,7 +3,8 @@
 Mind Gallery Cloud คือแพลตฟอร์มเว็บแอปพลิเคชันสำหรับจัดเก็บและเผยแพร่ผลงานรูปภาพ โดยโปรเจคนี้เป็นการนำระบบ 
 
 ### **Mind Gallery เดิมมาต่อยอดและยกระดับ** 
-
+[Mind Gallery](https://github.com/HighTower-s/MIND_GALLERY)
+<br>
 ขึ้นสู่ระบบ Cloud Computing อย่างเต็มรูปแบบบนโครงข่ายของ AWS  เพื่อรองรับการจัดการไฟล์ภาพและข้อมูลที่มีประสิทธิภาพมากขึ้น
 
 ![cloud architecture](./preview_image/cloud.png)
